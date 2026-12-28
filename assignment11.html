@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Assignment 11</title>
+<style>
+  .skip-link { position: absolute; left: -999px; }
+  .skip-link:focus { left: 10px; top: 10px; background: #fff; padding: 6px; }
+</style>
+</head>
+<body>
+<a href="#main">Skip to main content</a>
+<nav aria-label="Main menu">
+  <a href="#">Home</a> <a href="#">Help</a>
+</nav>
+<main id="main">
+  <h1>Accessible Page</h1>
+  <img src="banner.jpg" alt="College banner" width="300">
+  <button aria-label="Close">X</button>
+  <p>
+    <label for="q">Search:</label>
+    <input type="search" id="q" name="q">
+  </p>
+</main>
+</body>
+</html>
